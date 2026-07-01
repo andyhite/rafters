@@ -22,7 +22,7 @@
     "@fontsource/roboto": "^5.1.0",
     "@microsoft/api-extractor": "^7.48.0",
     "@mui/material": "^6.1.10",
-    "@storybook/addon-actions": "^8.4.7",
+    "@storybook/addon-actions": "^9.0.8",
     "@storybook/addon-essentials": "^8.4.7",
     "@storybook/addon-themes": "^8.4.7",
     "@storybook/blocks": "^8.4.7",
