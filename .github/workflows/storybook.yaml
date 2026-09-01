@@ -55,7 +55,7 @@ jobs:
         run: |
           echo "node-version=$(./scripts/tool-versions.sh nodejs)" >> $GITHUB_OUTPUT
           echo "pnpm-version=$(./scripts/tool-versions.sh pnpm)" >> $GITHUB_OUTPUT
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           version: ${{ steps.tool-versions.outputs.pnpm-version }}
       - uses: actions/setup-node@v4
